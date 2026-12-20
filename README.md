@@ -54,8 +54,10 @@ the **corrected BER over the 36 message bits** after BCH decoding.
 1. **At equal payload, post-hoc ECC beats end-to-end ECC.** With the same
    36-bit payload and the same code, applying BCH(7,4) to the M2 weights after
    training beats M3 by a wide margin at JPEG Q50 (5.18% vs 21.94%). M3 wins
-   on clean image quality (+3.0 dB PSNR) and salt & pepper, and loses on most
-   compression / geometric / Gaussian-noise attacks.
+   on clean image quality (+3.0 dB PSNR) and on salt & pepper 0.05 (2.94 pp
+   lower corrected BER), and is significantly worse on JPEG Q50/Q70, crop 50%,
+   rotation 5° and Gaussian noise; the other 10 attacks are statistically tied
+   (`analysis/equal_payload_finding.py`).
 
 2. **Most of M3's robustness loss comes from the larger noise pool, not from
    end-to-end training.** M3-narrow (end-to-end BCH with M2's 6-layer pool)
