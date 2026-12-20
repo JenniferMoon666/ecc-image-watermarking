@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data and outputs (not redistributed)
+datasets/
+outputs/
+temp/
+
+# Checkpoints: large binaries, distributed via GitHub Releases
+checkpoints/*.pth
+checkpoints/*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

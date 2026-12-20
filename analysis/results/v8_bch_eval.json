@@ -1,0 +1,42 @@
+{
+  "clean": {
+    "raw_ber": 0.0,
+    "bch_corrected_ber": 0.0,
+    "success_rate": 1.0
+  },
+  "jpeg_q50": {
+    "raw_ber": 0.07768627450980392,
+    "bch_corrected_ber": 0.08411764705882353,
+    "success_rate": 1.0
+  },
+  "jpeg_q70": {
+    "raw_ber": 0.02007843137254902,
+    "bch_corrected_ber": 0.011764705882352941,
+    "success_rate": 1.0
+  },
+  "crop_75": {
+    "raw_ber": 0.0002745098039215687,
+    "bch_corrected_ber": 0.0,
+    "success_rate": 1.0
+  },
+  "crop_50": {
+    "raw_ber": 0.1440392156862745,
+    "bch_corrected_ber": 0.1552156862745098,
+    "success_rate": 1.0
+  },
+  "gaussian_blur_2": {
+    "raw_ber": 0.000980392156862745,
+    "bch_corrected_ber": 0.00031372549019607844,
+    "success_rate": 1.0
+  },
+  "median_filter_5": {
+    "raw_ber": 0.0006666666666666668,
+    "bch_corrected_ber": 0.00023529411764705883,
+    "success_rate": 1.0
+  },
+  "salt_pepper_01": {
+    "raw_ber": 0.23933333333333334,
+    "bch_corrected_ber": 0.24776470588235291,
+    "success_rate": 1.0
+  }
+}

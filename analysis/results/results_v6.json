@@ -1,0 +1,55 @@
+{
+  "clean": {
+    "ber": 9.375e-05,
+    "psnr": 32.43502820968628,
+    "ssim": 0.8772648875266313
+  },
+  "jpeg_q50": {
+    "ber": 0.072875
+  },
+  "jpeg_q70": {
+    "ber": 0.020875
+  },
+  "jpeg_q90": {
+    "ber": 0.0009375
+  },
+  "crop_keep_0_75": {
+    "ber": 0.00078125
+  },
+  "crop_keep_0_50": {
+    "ber": 0.16125
+  },
+  "crop_keep_0_25": {
+    "ber": 0.37053125
+  },
+  "rotation_3": {
+    "ber": 6.25e-05
+  },
+  "rotation_5": {
+    "ber": 0.000375
+  },
+  "gaussian_blur_s1": {
+    "ber": 6.25e-05
+  },
+  "gaussian_blur_s2": {
+    "ber": 0.0003125
+  },
+  "gaussian_noise_001": {
+    "ber": 0.001375
+  },
+  "gaussian_noise_005": {
+    "ber": 0.037875
+  },
+  "median_filter_k3": {
+    "ber": 6.25e-05
+  },
+  "median_filter_k5": {
+    "ber": 0.00134375
+  },
+  "salt_pepper_005": {
+    "ber": 0.04225
+  },
+  "salt_pepper_01": {
+    "ber": 0.1030625
+  }
+}

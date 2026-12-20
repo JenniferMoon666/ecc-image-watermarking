@@ -1,0 +1,13 @@
+# Core (training + evaluation)
+torch>=2.0
+torchvision>=0.15
+kornia>=0.7
+numpy>=1.24
+Pillow>=9.5
+
+# ECC
+galois>=0.4
+
+# Analysis scripts
+scipy>=1.10
+matplotlib>=3.7

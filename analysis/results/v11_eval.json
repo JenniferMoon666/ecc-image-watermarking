@@ -1,0 +1,72 @@
+{
+  "clean": {
+    "raw_ber": 0.0,
+    "bch_corrected_ber": 0.0
+  },
+  "jpeg_q50": {
+    "raw_ber": 0.22811111111111118,
+    "bch_corrected_ber": 0.22594444444444445
+  },
+  "jpeg_q70": {
+    "raw_ber": 0.10044444444444445,
+    "bch_corrected_ber": 0.08133333333333331
+  },
+  "jpeg_q90": {
+    "raw_ber": 0.002,
+    "bch_corrected_ber": 0.00005555555555555555
+  },
+  "crop_75": {
+    "raw_ber": 0.0044444444444444444,
+    "bch_corrected_ber": 0.0002777777777777778
+  },
+  "crop_50": {
+    "raw_ber": 0.16627777777777777,
+    "bch_corrected_ber": 0.13127777777777777
+  },
+  "crop_25": {
+    "raw_ber": 0.34127777777777774,
+    "bch_corrected_ber": 0.3556111111111111
+  },
+  "rotation_3": {
+    "raw_ber": 0.002444444444444445,
+    "bch_corrected_ber": 0.0003333333333333333
+  },
+  "rotation_5": {
+    "raw_ber": 0.022611111111111116,
+    "bch_corrected_ber": 0.010666666666666667
+  },
+  "gaussian_blur_1": {
+    "raw_ber": 0.0,
+    "bch_corrected_ber": 0.0
+  },
+  "gaussian_blur_2": {
+    "raw_ber": 0.0,
+    "bch_corrected_ber": 0.0
+  },
+  "gaussian_noise_001": {
+    "raw_ber": 0.014833333333333332,
+    "bch_corrected_ber": 0.003666666666666667
+  },
+  "gaussian_noise_005": {
+    "raw_ber": 0.1903333333333333,
+    "bch_corrected_ber": 0.1841111111111111
+  },
+  "median_filter_3": {
+    "raw_ber": 0.0,
+    "bch_corrected_ber": 0.0
+  },
+  "median_filter_5": {
+    "raw_ber": 0.00005555555555555555,
+    "bch_corrected_ber": 0.0
+  },
+  "salt_pepper_005": {
+    "raw_ber": 0.10594444444444443,
+    "bch_corrected_ber": 0.08238888888888889
+  },
+  "salt_pepper_01": {
+    "raw_ber": 0.2322777777777778,
+    "bch_corrected_ber": 0.2338888888888889
+  },
+  "clean_psnr": 37.22691345214844,
+  "clean_ssim": 0.9328275322914124
+}

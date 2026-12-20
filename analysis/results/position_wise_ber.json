@@ -1,0 +1,12 @@
+{
+  "jpeg_q50": {
+    "images": 20,
+    "full64_ber": 0.09375,
+    "first36_ber": 0.09999999999999999,
+    "random36_ber_mean": 0.09411805555555555,
+    "random36_ber_std": 0.009010643462142528,
+    "per_position_ber_min": 0.0,
+    "per_position_ber_max": 0.35,
+    "per_position_ber_std": 0.07261843774138907
+  }
+}
