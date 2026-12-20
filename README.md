@@ -144,7 +144,8 @@ python src/prepare_data.py
 
 This writes to `datasets/` by default. **Checkpoints.** Place `m2.pth`,
 `m3.pth`, `m3narrow.pth` in `checkpoints/` (or point `WM_CKPT_DIR` at them).
-They are not tracked in git; see the GitHub Releases page of this repository.
+They are not tracked in git; download them from the
+[v1.0 release](https://github.com/JenniferMoon666/ecc-image-watermarking/releases/tag/v1.0).
 
 **Path overrides.** All paths resolve relative to the repository root:
 
